@@ -1,0 +1,17 @@
+# Binaries
+cmdWiz
+
+# Logs
+*.log
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+
+# Go
+vendor/
